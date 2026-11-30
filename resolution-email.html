@@ -1,0 +1,51 @@
+<!--
+  RailFood - EmailJS template: "Complaint Resolved"
+  Paste this into EmailJS -> Email Templates -> your template -> Content -> "Edit Content" (code / HTML mode).
+  Subject:  Your RailFood Complaint Has Been Resolved – {{complaint_reference}}
+  To Email: {{passenger_email}}
+-->
+<div style="margin:0;padding:24px 0;background:#f1f5f9;font-family:Segoe UI,Arial,sans-serif;color:#1e293b;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:600px;margin:0 auto;background:#ffffff;border-radius:12px;overflow:hidden;border:1px solid #e2e8f0;">
+    <tr>
+      <td style="background:#152852;padding:24px 28px;">
+        <div style="font-size:22px;font-weight:700;color:#ffffff;">RailFood</div>
+        <div style="font-size:13px;color:#adc3e7;margin-top:4px;">Railway Passenger Food Feedback &amp; Quality Audit</div>
+      </td>
+    </tr>
+    <tr>
+      <td style="height:4px;background:#f2a900;"></td>
+    </tr>
+    <tr>
+      <td style="padding:28px;">
+        <p style="margin:0 0 16px;font-size:16px;">Dear {{passenger_name}},</p>
+        <p style="margin:0 0 20px;line-height:1.6;">Your food-quality complaint has been reviewed by the railway quality team.</p>
+
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;">
+          <tr><td style="padding:14px 18px;border-bottom:1px solid #e2e8f0;"><span style="color:#64748b;font-size:13px;">Complaint Reference</span><br><strong style="font-size:15px;">{{complaint_reference}}</strong></td></tr>
+          <tr><td style="padding:14px 18px;border-bottom:1px solid #e2e8f0;"><span style="color:#64748b;font-size:13px;">Complaint Category</span><br><strong>{{complaint_category}}</strong></td></tr>
+          <tr><td style="padding:14px 18px;border-bottom:1px solid #e2e8f0;"><span style="color:#64748b;font-size:13px;">Food Product</span><br><strong>{{food_product}}</strong></td></tr>
+          <tr><td style="padding:14px 18px;border-bottom:1px solid #e2e8f0;"><span style="color:#64748b;font-size:13px;">Resolution Summary</span><br>{{resolution_summary}}</td></tr>
+          <tr><td style="padding:14px 18px;"><span style="color:#64748b;font-size:13px;">Resolved On</span><br>{{resolved_at}}</td></tr>
+        </table>
+
+        <p style="margin:20px 0 0;padding:12px 16px;background:#ecfdf5;border-left:4px solid #1e8e3e;color:#14532d;border-radius:4px;">
+          Your complaint has been marked as <strong>resolved</strong>.
+        </p>
+
+        <p style="margin:20px 0;line-height:1.6;">Thank you for helping improve railway food quality and passenger safety.</p>
+        <p style="margin:0 0 20px;line-height:1.6;">You may track your complaint using the secure tracking link provided below (enter the email address you used when submitting the complaint).</p>
+
+        <p style="text-align:center;margin:0 0 24px;">
+          <a href="{{tracking_link}}" style="display:inline-block;background:#152852;color:#ffffff;text-decoration:none;padding:12px 24px;border-radius:8px;font-weight:600;">Track My Complaint</a>
+        </p>
+
+        <p style="margin:0;line-height:1.6;">Regards,<br><strong>RailFood Quality &amp; Feedback Team</strong></p>
+      </td>
+    </tr>
+    <tr>
+      <td style="background:#f8fafc;padding:16px 28px;font-size:12px;color:#94a3b8;text-align:center;">
+        This is an automated message about complaint {{complaint_reference}}. Please do not reply to this email.
+      </td>
+    </tr>
+  </table>
+</div>
