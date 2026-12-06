@@ -1,0 +1,37 @@
+{
+  "name": "railfood-platform",
+  "private": true,
+  "version": "2.0.0",
+  "description": "RailFood - Railway Passenger Food Feedback & Quality Audit Platform (Next.js)",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 5173 -H 0.0.0.0",
+    "dev:https": "next dev -p 5173 -H 0.0.0.0 --experimental-https",
+    "build": "next build",
+    "start": "next start -p 4173 -H 0.0.0.0",
+    "preview": "next build && next start -p 4173 -H 0.0.0.0",
+    "check:no-ts": "node scripts/check-no-typescript.js",
+    "build:sql": "node scripts/build-all-in-one-sql.js",
+    "lan-ip": "node scripts/show-lan-ip.js"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.9",
+    "@supabase/supabase-js": "^2.119.2",
+    "date-fns": "^4.4.0",
+    "html5-qrcode": "^2.3.8",
+    "lucide-react": "^1.80.0",
+    "next": "^16.5.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.92.0",
+    "react-hot-toast": "^2.6.1",
+    "recharts": "^3.11.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.7.0",
+    "postcss": "^8.5.33",
+    "tailwindcss": "^3.4.19"
+  }
+}
