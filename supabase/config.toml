@@ -1,0 +1,50 @@
+# Supabase CLI configuration for RailFood.
+# Used by "npx supabase functions deploy" and local development.
+project_id = "railfood-platform"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+
+[db]
+port = 54322
+major_version = 17
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173"]
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false
+
+[storage]
+enabled = true
+file_size_limit = "5MiB"
+
+# ---------------------------------------------------------------------
+# Edge Functions (all written in JavaScript: index.js)
+# verify_jwt = false because:
+#   * submit-guest-complaint must work for guests (no login)
+#   * Supabase publishable keys (sb_publishable_...) are not JWTs
+# Every admin function performs its own authorization check in code
+# (valid login + role = 'admin' in the profiles table).
+# ---------------------------------------------------------------------
+[functions.submit-guest-complaint]
+verify_jwt = false
+entrypoint = "./functions/submit-guest-complaint/index.js"
+
+[functions.resolve-complaint]
+verify_jwt = false
+entrypoint = "./functions/resolve-complaint/index.js"
+
+[functions.send-resolution-email]
+verify_jwt = false
+entrypoint = "./functions/send-resolution-email/index.js"
+
+[functions.retry-resolution-email]
+verify_jwt = false
+entrypoint = "./functions/retry-resolution-email/index.js"
